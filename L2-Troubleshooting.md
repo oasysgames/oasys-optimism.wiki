@@ -1,1 +1,29 @@
 We provide a shell script for troubleshooting L2. By utilizing this script, you can verify whether your L2 is functioning properly or if there are any troubles. If there are no problems, the final output will be `All checks passed. System is operational`. If any unexpected errors or issues arise, it indicates that there may be some problems.
+
+## Getting Started
+Export the environment variables as below:
+```sh
+# Endpoints
+export L1_HTTP_URL=https://rpc.mainnet.oasys.games
+export L2_HTTP_URL=https://...
+
+# Chain ID
+export L2_CHAIN_ID=XXX...
+
+# L2 middleware accounts
+# refer to the Oasys documentation for address list:
+# https://docs.oasys.games/docs/verse-developer/how-to-build-verse/optional-configs#address-list
+export SEQUENCER_ADDRESS=0x00... (OVM_Sequencer)
+export PROPOSER_ADDRESS=0x00... (OVM_Proposer)
+export MESSAGE_RELAYER_ADDRESS=0x00... (set in message-relayer)
+# Contract addresses
+export CANONICAL_TRANSACTION_CHAIN_ADDRESS=0x00... (CanonicalTransactionChain)
+export STATE_COMMITMENT_CHAIN_ADDRESS=0x00... (StateCommitmentChain)
+```
+
+Execute script:
+```sh
+sh oasys-optimism-troubleshoot.sh
+```
+
+
