@@ -1,0 +1,1 @@
+We provide a shell script for troubleshooting L2. By utilizing this script, you can verify whether your L2 is functioning properly or if there are any troubles. If there are no problems, the final output will be `All checks passed. System is operational`. If any unexpected errors or issues arise, it indicates that there may be some problems.
