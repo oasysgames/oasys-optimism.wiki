@@ -21,7 +21,8 @@ export CANONICAL_TRANSACTION_CHAIN_ADDRESS=0x00... (CanonicalTransactionChain)
 export STATE_COMMITMENT_CHAIN_ADDRESS=0x00... (StateCommitmentChain)
 ```
 
-Execute script:
+Download scripts, then execute script:
+[oasys-optimism-troubleshoot.sh](https://gist.github.com/tak1827/dd33a42cfc1dca0141562897e1832579)
 ```sh
 sh oasys-optimism-troubleshoot.sh
 ```
