@@ -27,4 +27,4 @@ Download scripts, then execute script:
 sh oasys-optimism-troubleshoot.sh
 ```
 
-
+Please ensure the final output reads `All checks passed. System is operational`. If not, there may be an issue with your building setup. Follow the instructions provided in the output carefully.
