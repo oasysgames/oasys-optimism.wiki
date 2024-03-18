@@ -38,7 +38,10 @@ Download scripts, then execute script:
 [oasys-optimism-monitoring.sh](https://gist.github.com/georgefuru/eaf9c1618f6662a5a648fb9a77fbe126)
 
 ```bash
-bash oasys-optimism-monitoring.sh
+bash oasys-optimism-monitoring.sh --output ~/oasys-optimism-monitoring.log
 ```
+An output path for the log file can be specified using the optional "--output" option. If omitted, the log will be output to "~/oasys-optimism-monitoring.log".
 
 Please schedule the above shell script to run regularly using cron or similar tools.
+
+After setup, please check the log file (the default path is '~/oasys-optimism-monitoring.log') to confirm that the script is working correctly.
