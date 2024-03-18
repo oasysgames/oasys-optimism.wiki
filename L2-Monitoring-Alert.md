@@ -3,8 +3,8 @@ We offer a shell script designed to ensure your Verse is operating smoothly. Sho
 By executing this script at regular intervals, for instance through cron, you'll be promptly alerted if anything goes awry. We encourage you to incorporate this shell script into your infrastructure monitoring system. Despite Verse being a blockchain, traditional web2 monitoring approaches, such as health checks and tracking CPU and memory usage, remain effective. This script specifically checks for L2-related concerns.
 
 To set up notifications for Slack/Discord endpoints, please follow the links below:
-- [aaaaa]()
-- [bbbbb]()
+- [Slack | Sending messages using incoming webhooks](https://api.slack.com/messaging/webhooks)
+- [Discord | Intro to Webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
 ## Getting Started
 
