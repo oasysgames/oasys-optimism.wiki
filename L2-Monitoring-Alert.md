@@ -29,7 +29,6 @@ export CANONICAL_TRANSACTION_CHAIN_ADDRESS=0x00... (CanonicalTransactionChain)
 export STATE_COMMITMENT_CHAIN_ADDRESS=0x00... (StateCommitmentChain)
 
 # Send message settings
-export SEND_MESSAGE_TYPE=1 # 1: Discord, 2: Slack
 export DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/xxx/xxx
 export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/xxx/xxx/xxx
 ```
