@@ -1,5 +1,6 @@
 We provide a shell script for troubleshooting L2. By utilizing this script, you can verify whether your L2 is functioning properly or if there are any troubles. If there are no problems, the final output will be `All checks passed. System is operational`. If any unexpected errors or issues arise, it indicates that there may be some problems.
 
+# For Verse v0
 ## Getting Started
 Export the environment variables as below:
 ```sh
@@ -25,6 +26,36 @@ Download scripts, then execute script:
 [oasys-optimism-troubleshoot.sh](https://gist.github.com/tak1827/dd33a42cfc1dca0141562897e1832579)
 ```sh
 sh oasys-optimism-troubleshoot.sh
+```
+
+Please ensure the final output reads `All checks passed. System is operational`. If not, there may be an issue with your building setup. Follow the instructions provided in the output carefully.
+
+# For Verse v1
+## Getting Started
+Export the environment variables as below:
+```sh
+# Endpoints
+export L1_HTTP_URL=https://rpc.mainnet.oasys.games
+export L2_HTTP_URL=https://...
+
+# Chain ID
+export L2_CHAIN_ID=XXX...
+
+# L2 middleware accounts
+# Obtain those address from the site bellow:
+# https://tools-fe.oasys.games/check-verse
+export PROPOSER_ADDRESS=0x00... (L2OutputOracleProposer)
+export BATCHER_ADDRESS=0x00... (OVM_Proposer)
+export MESSAGE_RELAYER_ADDRESS=0x00... (set in message-relayer)
+# Contract addresses
+export CANONICAL_TRANSACTION_CHAIN_ADDRESS=0x00... (CanonicalTransactionChain)
+export STATE_COMMITMENT_CHAIN_ADDRESS=0x00... (StateCommitmentChain)
+```
+
+Download scripts, then execute script:
+[oasys-opstack-troubleshoot.sh](https://gist.github.com/tak1827/53089adfa6797a189f6e1ec025768d7a)
+```sh
+sh oasys-opstack-troubleshoot.sh
 ```
 
 Please ensure the final output reads `All checks passed. System is operational`. If not, there may be an issue with your building setup. Follow the instructions provided in the output carefully.
