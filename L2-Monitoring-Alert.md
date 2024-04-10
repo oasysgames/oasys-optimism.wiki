@@ -6,6 +6,50 @@ To set up notifications for Slack/Discord endpoints, please follow the links bel
 - [Slack | Sending messages using incoming webhooks](https://api.slack.com/messaging/webhooks)
 - [Discord | Intro to Webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
+# For Verse v1
+## Getting Started
+
+Export the environment variables as below:
+
+```sh
+# Endpoints
+export L1_HTTP_URL=https://rpc.mainnet.oasys.games
+export L2_HTTP_URL=https://...
+
+# Chain ID
+export L2_CHAIN_ID=XXX...
+
+# L2 middleware accounts
+# Obtain those address from the site bellow:
+# https://tools-fe.oasys.games/check-verse
+export PROPOSER_ADDRESS=0x00... (L2OutputOracleProposer)
+export BATCHER_ADDRESS=0x00... (BatchSender)
+export MESSAGE_PROVER_ADDRESS=0x00...(set in message-relayer)
+export MESSAGE_RELAYER_ADDRESS=0x00... (MessageRelayer)
+# Contract addresses
+export OUTPUT_ORACLE_ADDRESS=0x00... (L2OutputOracleProxy)
+export L2_BLOCK_TIME=X (l2BlockTime in deploy-config.json)
+export OUTPUT_ORACLE_SUBMISSION_INTERVAL=X (l2OutputOracleSubmissionInterval in deploy-config.json)
+
+# Send message settings
+export DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/xxx/xxx
+export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/xxx/xxx/xxx
+```
+
+Download scripts, then execute script:
+[oasys-opstack-monitoring.sh](https://gist.github.com/georgefuru/d82f39a9fb7818cfcc99f50e0f861e09)
+
+```bash
+bash oasys-opstack-monitoring.sh --output ~/oasys-opstack-monitoring.log
+```
+An output path for the log file can be specified using the optional "--output" option. If omitted, the log will be output to "~/oasys-opstack-monitoring.log".
+
+Please schedule the above shell script to run regularly using cron or similar tools.  
+We recommend setting it up to run with ample intervals due to the lengthy time it takes to execute a script once.
+
+After setup, please check the log file (the default path is '~/oasys-opstack-monitoring.log') to confirm that the script is working correctly.
+
+# For Verse v0
 ## Getting Started
 
 Export the environment variables as below:
