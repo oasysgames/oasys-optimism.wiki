@@ -18,7 +18,7 @@ export PROPOSER_ADDRESS=0x00... (L2OutputOracleProposer)
 export BATCHER_ADDRESS=0x00... (BatchSender)
 export MESSAGE_PROVER_ADDRESS=0x00...(set in message-relayer)
 export MESSAGE_RELAYER_ADDRESS=0x00... (MessageRelayer)
-export VERIFY_SUBMITTER_ADDRESS-0x00.. (set in verse-verifier)
+export VERIFY_SUBMITTER_ADDRESS=0x00.. (set in verse-verifier)
 # Contract addresses
 export OUTPUT_ORACLE_ADDRESS=0x00... (L2OutputOracleProxy)
 export L2_BLOCK_TIME=X (l2BlockTime in deploy-config.json)
