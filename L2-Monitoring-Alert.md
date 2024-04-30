@@ -69,6 +69,7 @@ export L2_CHAIN_ID=XXX...
 export SEQUENCER_ADDRESS=0x00... (OVM_Sequencer)
 export PROPOSER_ADDRESS=0x00... (OVM_Proposer)
 export MESSAGE_RELAYER_ADDRESS=0x00... (set in message-relayer)
+export VERIFY_SUBMITTER_ADDRESS=0x00.. (set in verse-submitter)
 # Contract addresses
 export CANONICAL_TRANSACTION_CHAIN_ADDRESS=0x00... (CanonicalTransactionChain)
 export STATE_COMMITMENT_CHAIN_ADDRESS=0x00... (StateCommitmentChain)
