@@ -23,6 +23,9 @@ export VERIFY_SUBMITTER_ADDRESS=0x00.. (set in verse-verifier)
 export OUTPUT_ORACLE_ADDRESS=0x00... (L2OutputOracleProxy)
 export L2_BLOCK_TIME=X (l2BlockTime in deploy-config.json)
 export OUTPUT_ORACLE_SUBMISSION_INTERVAL=X (l2OutputOracleSubmissionInterval in deploy-config.json)
+
+# API Endpoints
+export MESSAGE_RELAYER_API_URL=http://... (Message Relayer API | ex. http://127.0.0.1:7300)
 ```
 
 Download scripts, then execute script:
@@ -54,6 +57,9 @@ export VERIFY_SUBMITTER_ADDRESS=0x00.. (set in verse-submitter)
 # Contract addresses
 export CANONICAL_TRANSACTION_CHAIN_ADDRESS=0x00... (CanonicalTransactionChain)
 export STATE_COMMITMENT_CHAIN_ADDRESS=0x00... (StateCommitmentChain)
+
+# API Endpoints
+export MESSAGE_RELAYER_API_URL=http://... (Message Relayer API | ex. http://127.0.0.1:7300)
 ```
 
 Download scripts, then execute script:
