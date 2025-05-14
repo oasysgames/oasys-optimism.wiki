@@ -30,8 +30,8 @@ export MESSAGE_RELAYER_API_URL=http://... (Message Relayer API | ex. http://127.
 
 Download scripts, then execute script:
 [oasys-opstack-troubleshoot.sh](https://gist.github.com/tak1827/53089adfa6797a189f6e1ec025768d7a)
-```sh
-sh oasys-opstack-troubleshoot.sh
+```bash
+bash oasys-opstack-troubleshoot.sh
 ```
 
 Please ensure the final output reads `All checks passed. System is operational`. If not, there may be an issue with your building setup. Follow the instructions provided in the output carefully.
@@ -64,8 +64,8 @@ export MESSAGE_RELAYER_API_URL=http://... (Message Relayer API | ex. http://127.
 
 Download scripts, then execute script:
 [oasys-optimism-troubleshoot.sh](https://gist.github.com/tak1827/dd33a42cfc1dca0141562897e1832579)
-```sh
-sh oasys-optimism-troubleshoot.sh
+```bash
+bash oasys-optimism-troubleshoot.sh
 ```
 
 Please ensure the final output reads `All checks passed. System is operational`. If not, there may be an issue with your building setup. Follow the instructions provided in the output carefully.
